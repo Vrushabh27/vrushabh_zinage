@@ -16,7 +16,7 @@ body {
 
 @media (min-width: 1200px) {
     .container {
-      width: 94%;
+      width: 80%;
       max-width: 1600px;
     }
 }
