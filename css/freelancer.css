@@ -16,7 +16,13 @@ body {
 
 @media (min-width: 1200px) {
     .container {
-      width: 940px;
+      width: 1170px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container {
+      width: 1300px;
     }
 }
 
@@ -634,3 +640,7 @@ footer .footer-below {
         background-position: top;
     }
   }
+
+header .col-xs-4 > .img-circle {
+    max-width: 340px;
+}
